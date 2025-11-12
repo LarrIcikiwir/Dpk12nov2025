@@ -1,0 +1,45 @@
+* {
+  max-width: 480px;
+  margin: auto;
+  color: white;
+}
+
+.semua{
+  background-color: #5788f2;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 90px;
+}
+.head img[alt=a] {
+  width: 150px;
+}
+.head img[alt=aa] {
+  width: 40px;
+}
+
+.tengah {
+  text-align: center;
+  padding: 40px 20px;
+}
+.tengah img {
+  width: 60%;
+}
+
+.bawah {
+  padding: 0px 20px 20px 20px;
+}
+.bawah p {
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+  margin-left: 160px;
+  padding: 10px;
+  font-weight: 500;
+  border: 2px solid black;
+  border-radius: 10px;
+}
